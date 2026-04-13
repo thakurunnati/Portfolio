@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-background: #131313;
+  --color-primary: #F7E1C2;
+  --color-on-primary: #3B2E19;
+  --color-surface-lowest: #0E0E0E;
+  --color-surface-low: #1C1B1C;  
+  --color-surface-high: #2A2A2A;
+  --color-on-surface: #E5E2E1;
+  --color-on-surface-variant: #CFC5B9;
+  --color-outline-variant: 76 70 61 / 0.2; 
+  
+  --font-family-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-family-serif: "Newsreader", serif;
+  --font-family-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+:root {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: #131313;
+  --color-primary: #F7E1C2;
+  --color-on-primary: #3B2E19;
+  --color-surface-lowest: #0E0E0E;
+  --color-surface-low: #1C1B1B;
+  --color-surface-high: #2A2A2A;
+  --color-on-surface: #E5E2E1;
+  --color-on-surface-variant: #CFC5B9;
+  --color-outline-variant: rgba(76, 70, 61, 0.2);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer components {
+  .glass {
+    background-color: rgba(28, 27, 27, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--color-outline-variant);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
